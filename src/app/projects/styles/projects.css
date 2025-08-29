@@ -1,0 +1,59 @@
+/* projects/styles/projects.css */
+.sidebar {
+  width: 200px;
+  padding: 20px;
+  background: #f0f0f0;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 10px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+/* Efecto hover en los links de la sidebar */
+.sidebar li a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.2s;
+}
+
+.sidebar li a:hover {
+  color: #16a085; /* color diferente al pasar el mouse */
+}
+
+/* Tarjetas de proyectos en el índice */
+.project-card {
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  margin-bottom: 15px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: block;
+  text-align: center;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Grid de proyectos */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
